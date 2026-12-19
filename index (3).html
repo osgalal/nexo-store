@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nexo Store | متجر إلكتروني مصري</title>
+<meta name="description" content="Nexo Store متجر إلكتروني في مصر متخصص في التجارة الإلكترونية. للتواصل والطلب: ‎+20 155 100 7923">
+<meta name="theme-color" content="#070B18">
+<script>document.documentElement.className += ' js';</script>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nexo Store">
+<meta property="og:title" content="Nexo Store | متجر إلكتروني مصري">
+<meta property="og:description" content="متجر إلكتروني في مصر متخصص في التجارة الإلكترونية. للتواصل والطلب: ‎+20 155 100 7923">
+<meta property="og:url" content="https://osgalal.github.io/nexo-store/">
+<meta property="og:locale" content="ar_EG">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237C5CFF'/%3E%3Cstop offset='1' stop-color='%2322D3EE'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M20 46V18h6l14 18V18h6v28h-6L26 28v18z' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#070B18;
+    --ink-2:#0E1530;
+    --body:#0F1428;
+    --muted:#5B6478;
+    --line:#E6E9F2;
+    --bg:#FFFFFF;
+    --bg-soft:#F6F7FC;
+    --brand:#7C5CFF;
+    --brand-2:#22D3EE;
+    --brand-deep:#5B3BE0;
+    --radius:20px;
+    --shadow-sm:0 1px 2px rgba(11,17,40,.06),0 8px 24px rgba(11,17,40,.06);
+    --shadow-lg:0 24px 60px rgba(11,17,40,.14);
+    --wrap:1160px;
+    --font:system-ui,-apple-system,"Segoe UI","Noto Sans Arabic","Noto Kufi Arabic",Tahoma,Arial,sans-serif;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    margin:0;font-family:var(--font);background:var(--bg);color:var(--body);
+    line-height:1.75;font-size:17px;letter-spacing:0;
+    -webkit-font-smoothing:antialiased;
+  }
+  img,svg{max-width:100%}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3,h4{margin:0;line-height:1.35;letter-spacing:-.01em;font-weight:800}
+  p{margin:0}
+  ul{margin:0;padding:0;list-style:none}
+  .wrap{width:100%;max-width:var(--wrap);margin-inline:auto;padding-inline:22px}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:13px;font-weight:700;letter-spacing:.06em;
+    color:var(--brand-deep);background:rgba(124,92,255,.10);
+    border:1px solid rgba(124,92,255,.20);border-radius:999px;padding:6px 14px;
+  }
+  .eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px rgba(124,92,255,.18)}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    font-family:inherit;font-size:16px;font-weight:700;line-height:1;
+    padding:16px 26px;border-radius:14px;border:1px solid transparent;
+    cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease,border-color .18s ease;
+    white-space:nowrap;
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn-primary{
+    color:#fff;background:linear-gradient(120deg,var(--brand) 0%,var(--brand-deep) 55%,#3D7BFF 100%);
+    box-shadow:0 12px 30px rgba(91,59,224,.30);
+  }
+  .btn-primary:hover{box-shadow:0 16px 38px rgba(91,59,224,.38);transform:translateY(-2px)}
+  .btn-ghost{background:transparent;border-color:rgba(255,255,255,.22);color:#fff}
+  .btn-ghost:hover{background:rgba(255,255,255,.08)}
+  .btn-line{background:#fff;border-color:var(--line);color:var(--body);box-shadow:var(--shadow-sm)}
+  .btn-line:hover{border-color:#CDD3E6;transform:translateY(-2px)}
+
+  /* ---------- header ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(7,11,24,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    border-bottom:1px solid rgba(255,255,255,.07);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:18px;height:74px}
+  .brand{display:flex;align-items:center;gap:12px;color:#fff}
+  .brand-mark{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;
+    background:linear-gradient(135deg,var(--brand),var(--brand-2));box-shadow:0 8px 20px rgba(124,92,255,.35)}
+  .brand-mark svg{width:22px;height:22px;display:block}
+  .brand-name{display:flex;flex-direction:column;line-height:1.1}
+  .brand-name b{font-size:19px;font-weight:800;letter-spacing:.04em}
+  .brand-name span{font-size:10.5px;letter-spacing:.34em;color:rgba(255,255,255,.55);font-weight:700}
+  .nav-links{display:flex;align-items:center;gap:6px}
+  .nav-links a{
+    color:rgba(255,255,255,.76);font-size:15px;font-weight:600;padding:9px 14px;border-radius:10px;
+    transition:color .18s ease,background .18s ease;
+  }
+  .nav-links a:hover{color:#fff;background:rgba(255,255,255,.08)}
+  .nav-cta{display:flex;align-items:center;gap:10px}
+  .nav-cta .btn{padding:12px 20px;font-size:15px;border-radius:12px}
+  .nav-toggle{display:none;width:44px;height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.18);
+    background:rgba(255,255,255,.06);color:#fff;cursor:pointer;align-items:center;justify-content:center}
+  .nav-toggle svg{width:20px;height:20px}
+  .mobile-menu{display:none;border-top:1px solid rgba(255,255,255,.08);background:rgba(7,11,24,.97)}
+  .mobile-menu.open{display:block}
+  .mobile-menu ul{padding:10px 0 18px}
+  .mobile-menu a{display:block;color:rgba(255,255,255,.85);padding:12px 22px;font-weight:600}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;overflow:hidden;background:var(--ink);color:#fff;padding:64px 0 92px}
+  .hero::before{
+    content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(900px 520px at 82% -10%,rgba(124,92,255,.45),transparent 62%),
+      radial-gradient(700px 460px at 8% 8%,rgba(34,211,238,.22),transparent 60%),
+      radial-gradient(600px 400px at 50% 115%,rgba(61,123,255,.20),transparent 65%);
+    pointer-events:none;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;opacity:.35;pointer-events:none;
+    background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
+                     linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+    background-size:64px 64px;
+    mask-image:radial-gradient(circle at 50% 20%,#000 0%,transparent 72%);
+    -webkit-mask-image:radial-gradient(circle at 50% 20%,#000 0%,transparent 72%);
+  }
+  .hero .wrap{position:relative;z-index:1}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+  .hero h1{font-size:clamp(38px,6vw,66px);letter-spacing:-.02em;margin-top:22px}
+  .hero h1 .en{display:block;font-size:.86em;letter-spacing:-.01em;background:linear-gradient(100deg,#fff 10%,#C9C2FF 45%,#8BE9F6 90%);
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero h1 .ar{display:block;font-size:.52em;font-weight:700;color:rgba(255,255,255,.9);margin-top:14px;letter-spacing:0}
+  .hero p.lead{margin-top:20px;color:rgba(255,255,255,.72);font-size:18px;max-width:34em}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:26px;margin-top:40px;padding-top:26px;border-top:1px solid rgba(255,255,255,.10)}
+  .hero-meta div{display:flex;flex-direction:column;gap:2px}
+  .hero-meta b{font-size:15px;font-weight:700;color:#fff}
+  .hero-meta span{font-size:13px;color:rgba(255,255,255,.55)}
+
+  .hero-card{
+    position:relative;border-radius:26px;padding:26px;
+    background:linear-gradient(160deg,rgba(255,255,255,.20),rgba(255,255,255,.07));
+    border:1px solid rgba(255,255,255,.16);
+    box-shadow:var(--shadow-lg);
+    backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+  }
+  .hero-card-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .hero-card-top span{font-size:12px;letter-spacing:.18em;color:rgba(255,255,255,.55);font-weight:700}
+  .hero-card-top i{width:8px;height:8px;border-radius:50%;background:#39D98A;box-shadow:0 0 0 5px rgba(57,217,138,.16);display:block}
+  .hero-mono{
+    margin-top:26px;border-radius:18px;padding:34px 24px;text-align:center;
+    background:linear-gradient(135deg,rgba(124,92,255,.92),rgba(34,211,238,.62));
+    border:1px solid rgba(255,255,255,.28);
+  }
+  .hero-mono b{display:block;font-size:clamp(30px,4.4vw,42px);letter-spacing:.10em;font-weight:800;color:#fff}
+  .hero-mono span{display:block;margin-top:8px;font-size:12px;letter-spacing:.3em;color:rgba(255,255,255,.8);font-weight:700}
+  .chips{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+  .chip{
+    display:flex;align-items:center;gap:9px;padding:12px 14px;border-radius:12px;
+    background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.14);
+    font-size:13.5px;font-weight:600;color:rgba(255,255,255,.92)
+  }
+  .chip svg{width:16px;height:16px;flex:0 0 auto;color:#8BE9F6}
+
+  /* ---------- generic sections ---------- */
+  .section{padding:88px 0}
+  .section.soft{background:var(--bg-soft);border-block:1px solid var(--line)}
+  .section-head{max-width:720px;margin-bottom:48px}
+  .section-head h2{font-size:clamp(27px,3.4vw,38px);margin-top:16px}
+  .section-head p{margin-top:14px;color:var(--muted);font-size:17px}
+
+  .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+  .about-copy p+p{margin-top:16px}
+  .about-copy p{color:#39415A;font-size:17px}
+  .about-points{margin-top:28px;display:grid;gap:14px}
+  .about-points li{display:flex;gap:12px;align-items:flex-start;font-weight:600;color:var(--body)}
+  .about-points svg{width:22px;height:22px;flex:0 0 auto;color:var(--brand);margin-top:4px}
+  .about-panel{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:28px;box-shadow:var(--shadow-sm);
+  }
+  .about-panel h3{font-size:18px}
+  .about-panel .row{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px dashed var(--line);font-size:15px}
+  .about-panel .row:last-child{border-bottom:0;padding-bottom:0}
+  .about-panel .row span{color:var(--muted)}
+  .about-panel .row b{font-weight:700}
+  .about-panel .row a{color:var(--brand-deep);font-weight:800;direction:ltr;unicode-bidi:embed}
+
+  .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;
+    box-shadow:var(--shadow-sm);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#D9DEEE}
+  .card .ico{
+    width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+    background:linear-gradient(135deg,rgba(124,92,255,.14),rgba(34,211,238,.14));
+    border:1px solid rgba(124,92,255,.16);color:var(--brand-deep);margin-bottom:16px;
+  }
+  .card .ico svg{width:22px;height:22px}
+  .card h3{font-size:17.5px}
+  .card p{margin-top:9px;color:var(--muted);font-size:15px}
+
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:step}
+  .step{
+    position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:30px 26px 26px;box-shadow:var(--shadow-sm);
+  }
+  .step .num{
+    font-size:13px;font-weight:800;letter-spacing:.16em;color:var(--brand-deep);
+    background:rgba(124,92,255,.10);border-radius:8px;padding:4px 10px;display:inline-block;
+  }
+  .step h3{font-size:18px;margin-top:16px}
+  .step p{margin-top:8px;color:var(--muted);font-size:15px}
+  .step::after{
+    content:"";position:absolute;inset-inline-start:-11px;top:44px;width:22px;height:2px;
+    background:linear-gradient(90deg,var(--brand),transparent);opacity:.35;
+  }
+  .step:first-child::after{display:none}
+
+  /* ---------- contact ---------- */
+  .contact{position:relative;overflow:hidden;background:var(--ink);color:#fff;padding:84px 0}
+  .contact::before{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(700px 420px at 78% 10%,rgba(124,92,255,.42),transparent 60%),
+               radial-gradient(560px 360px at 12% 90%,rgba(34,211,238,.20),transparent 60%);
+  }
+  .contact .wrap{position:relative;z-index:1}
+  .contact-box{
+    display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;
+    background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);
+    border-radius:28px;padding:44px;
+  }
+  .contact h2{font-size:clamp(26px,3.2vw,36px);margin-top:16px}
+  .contact p{margin-top:14px;color:rgba(255,255,255,.7);font-size:16.5px;max-width:32em}
+  .phone-card{
+    background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);
+    border-radius:22px;padding:28px;text-align:center;
+  }
+  .phone-card span.lbl{font-size:12.5px;letter-spacing:.16em;color:rgba(255,255,255,.55);font-weight:700}
+  .phone-card a.num{
+    display:block;margin-top:10px;font-size:clamp(22px,3.4vw,32px);font-weight:800;letter-spacing:.01em;
+    direction:ltr;unicode-bidi:embed;color:#fff;white-space:nowrap;
+  }
+  .phone-card a.num:hover{color:#C9C2FF}
+  .phone-card .actions{display:grid;gap:10px;margin-top:20px}
+  .copy-note{font-size:13px;color:#8BE9F6;min-height:18px;margin-top:10px}
+
+  /* ---------- footer ---------- */
+  .site-footer{background:#04060F;color:rgba(255,255,255,.62);padding:52px 0 28px;font-size:14.5px}
+  .footer-top{display:flex;justify-content:space-between;gap:36px;flex-wrap:wrap;padding-bottom:30px;border-bottom:1px solid rgba(255,255,255,.09)}
+  .footer-brand{max-width:420px}
+  .footer-brand p{margin-top:14px;color:rgba(255,255,255,.5);font-size:14px}
+  .footer-cols{display:flex;gap:64px;flex-wrap:wrap}
+  .footer-col h4{font-size:13px;letter-spacing:.14em;color:rgba(255,255,255,.45);margin-bottom:14px}
+  .footer-col li{margin-bottom:10px}
+  .footer-col a{color:rgba(255,255,255,.75)}
+  .footer-col a:hover{color:#fff}
+  .footer-col .num{direction:ltr;unicode-bidi:embed;display:inline-block}
+  .footer-bottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:22px;font-size:13px;color:rgba(255,255,255,.4)}
+
+  /* ---------- reveal ---------- */
+  .reveal{opacity:1}
+  @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+  .js .reveal.in{animation:rise .55s cubic-bezier(.22,.7,.3,1) both}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .js .reveal.in{animation:none}
+    .btn,.card{transition:none}
+  }
+
+  /* ---------- responsive ---------- */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:44px}
+    .about-grid{grid-template-columns:1fr;gap:32px}
+    .cards{grid-template-columns:repeat(2,1fr)}
+    .contact-box{grid-template-columns:1fr;gap:32px;padding:34px}
+    .nav-links{display:none}
+    .nav-toggle{display:inline-flex}
+  }
+  @media (max-width:760px){
+    body{font-size:16px}
+    .nav-cta .btn{display:none}
+    .hero{padding:44px 0 64px}
+    .hero h1 .ar{font-size:.56em}
+    .section{padding:64px 0}
+    .steps{grid-template-columns:1fr}
+    .step::after{display:none}
+    .hero-meta{gap:18px 26px}
+    .footer-cols{gap:36px}
+    .contact{padding:64px 0}
+  }
+  @media (max-width:520px){
+    .cards{grid-template-columns:1fr}
+    .chips{grid-template-columns:1fr}
+    .hero-card{padding:20px}
+    .contact-box{padding:24px}
+    .phone-card{padding:20px 14px}
+    .phone-card a.num{font-size:20.5px}
+    .brand-name b{font-size:17px}
+    .btn{width:100%}
+    .hero-actions{flex-direction:column;align-items:stretch}
+    .about-panel{padding:22px}
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <nav class="nav" aria-label="القائمة الرئيسية">
+      <a class="brand" href="#top" aria-label="Nexo Store">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M5 20V4h3.2L16 15.4V4h3v16h-3.2L8 8.6V20H5Z" fill="#fff"/></svg>
+        </span>
+        <span class="brand-name"><b>NEXO</b><span>STORE</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">عن المتجر</a></li>
+        <li><a href="#why">ليه Nexo</a></li>
+        <li><a href="#how">طريقة الطلب</a></li>
+        <li><a href="#contact">تواصل معنا</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a class="btn btn-primary" href="tel:+201551007923">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 3h2.2l1.6 4-2 1.3a12 12 0 0 0 5.3 5.3l1.3-2 4 1.6v2.2A2.6 2.6 0 0 1 16.4 18C10.1 17.4 6.6 13.9 6 7.6A2.6 2.6 0 0 1 6.6 3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+          اتصل بينا
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="فتح القائمة">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about">عن المتجر</a></li>
+      <li><a href="#why">ليه Nexo</a></li>
+      <li><a href="#how">طريقة الطلب</a></li>
+      <li><a href="#contact">تواصل معنا</a></li>
+      <li><a href="tel:+201551007923">اتصل بينا: ‎+20 155 100 7923</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow"><span class="dot"></span>متجر إلكتروني مصري</span>
+          <h1>
+            <span class="en">Nexo Store</span>
+            <span class="ar">التجارة الإلكترونية بشكل أبسط وأقرب</span>
+          </h1>
+          <p class="lead">
+            Nexo Store متجر إلكتروني في مصر متخصص في التجارة الإلكترونية. بنشتغل على إن تجربة الشراء تبقى واضحة من أول سؤال لحد استلام الطلب، وبكل التفاصيل على رقم واحد تقدر تكلمه في أي وقت.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="tel:+201551007923">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 3h2.2l1.6 4-2 1.3a12 12 0 0 0 5.3 5.3l1.3-2 4 1.6v2.2A2.6 2.6 0 0 1 16.4 18C10.1 17.4 6.6 13.9 6 7.6A2.6 2.6 0 0 1 6.6 3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+              كلمنا على ‎+20 155 100 7923
+            </a>
+            <a class="btn btn-ghost" href="#about">اعرف أكتر عن المتجر</a>
+          </div>
+          <div class="hero-meta">
+            <div><b>مصر</b><span>السوق الأساسي</span></div>
+            <div><b>تجارة إلكترونية</b><span>تخصص المتجر</span></div>
+            <div><b>رقم واحد</b><span>للتواصل والطلب</span></div>
+          </div>
+        </div>
+
+        <div class="hero-card reveal" aria-hidden="true">
+          <div class="hero-card-top"><span>NEXO STORE</span><i></i></div>
+          <div class="hero-mono">
+            <b>NEXO</b>
+            <span>ONLINE STORE</span>
+          </div>
+          <div class="chips">
+            <div class="chip">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16l-1.4 12H5.4L4 7Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 7a3 3 0 0 1 6 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              تسوق أونلاين
+            </div>
+            <div class="chip">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M6.6 3h2.2l1.6 4-2 1.3a12 12 0 0 0 5.3 5.3l1.3-2 4 1.6v2.2A2.6 2.6 0 0 1 16.4 18C10.1 17.4 6.6 13.9 6 7.6A2.6 2.6 0 0 1 6.6 3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+              تواصل مباشر
+            </div>
+            <div class="chip">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3v18M3 12h18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              طلب سهل
+            </div>
+            <div class="chip">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 12.5 9 17.5 20 6.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              متابعة الطلب
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="about-copy reveal">
+          <span class="eyebrow"><span class="dot"></span>عن المتجر</span>
+          <h2 style="margin-top:16px;font-size:clamp(27px,3.4vw,38px)">متجر إلكتروني متخصص في التجارة الإلكترونية</h2>
+          <p style="margin-top:18px">
+            Nexo Store متجر إلكتروني في مصر، وشغله الأساسي التجارة الإلكترونية: عرض المنتجات، استقبال الطلبات، ومتابعتها مع العميل لحد ما الطلب يوصله.
+          </p>
+          <p>
+            الصفحة دي بتعرّفك بالمتجر وبطريقة التواصل معاه. كل الطلبات والاستفسارات بتتم على رقم المتجر الرسمي، وده بيخليك تتكلم مع حد مسؤول عن طلبك بدل ما تلف بين صفحات ومتاجر.
+          </p>
+          <ul class="about-points">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/><path d="M8 12.4l2.7 2.6L16 9.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              متجر متخصص في التجارة الإلكترونية، مش صفحات عرض بس.
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/><path d="M8 12.4l2.7 2.6L16 9.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              السوق الأساسي مصر، والتواصل بالعربي.
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/><path d="M8 12.4l2.7 2.6L16 9.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              رقم واحد للطلب والاستفسار ومتابعة الطلب.
+            </li>
+          </ul>
+        </div>
+
+        <aside class="about-panel reveal" aria-label="بيانات المتجر">
+          <h3>بيانات التواصل</h3>
+          <div class="row"><span>اسم المتجر</span><b>Nexo Store</b></div>
+          <div class="row"><span>النشاط</span><b>تجارة إلكترونية</b></div>
+          <div class="row"><span>السوق</span><b>مصر</b></div>
+          <div class="row"><span>رقم التواصل</span><a href="tel:+201551007923">‎+20 155 100 7923</a></div>
+          <div class="row"><span>اللغة</span><b>العربية</b></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section class="section soft" id="why">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow"><span class="dot"></span>ليه Nexo</span>
+        <h2>الشراء أونلاين من غير تعقيد</h2>
+        <p>أربع حاجات بنشتغل عليها عشان تجربة الطلب تبقى بسيطة وواضحة من أولها لآخرها.</p>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16l-1.4 12H5.4L4 7Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 7a3 3 0 0 1 6 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></div>
+          <h3>تسوق من مكانك</h3>
+          <p>تختار اللي محتاجه من غير ما تتحرك، والطلب بيوصلك على العنوان اللي تحدده.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none"><path d="M6.6 3h2.2l1.6 4-2 1.3a12 12 0 0 0 5.3 5.3l1.3-2 4 1.6v2.2A2.6 2.6 0 0 1 16.4 18C10.1 17.4 6.6 13.9 6 7.6A2.6 2.6 0 0 1 6.6 3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></div>
+          <h3>تواصل مع حد حقيقي</h3>
+          <p>رقم واحد تكلم عليه أو تبعت عليه، وترد عليك تفاصيل طلبك من غير وسطاء.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.6" stroke="currentColor" stroke-width="1.7"/></svg></div>
+          <h3>متابعة لحد الاستلام</h3>
+          <p>بتعرف طلبك فين، وبتقدر تسأل عن أي تفصيلة قبل الشحن وبعده.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3 4.5 6.4v5.3c0 4.4 3.1 7.9 7.5 9.3 4.4-1.4 7.5-4.9 7.5-9.3V6.4L12 3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 12.2l2.2 2.2L15.3 10" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h3>تفاصيل واضحة</h3>
+          <p>السعر والتفاصيل بتتأكد قبل تنفيذ الطلب، مفيش مفاجآت في الآخر.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW -->
+  <section class="section" id="how">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow"><span class="dot"></span>طريقة الطلب</span>
+        <h2>ثلاث خطوات وبس</h2>
+        <p>مش محتاج تسجّل أو تعمل حساب. كلمة على الرقم وطلبك بيمشي.</p>
+      </div>
+      <div class="steps">
+        <article class="step reveal">
+          <span class="num">01</span>
+          <h3>اختار اللي محتاجه</h3>
+          <p>شوف المنتجات وحدد اللي يناسبك، ولو محتاج مساعدة اسأل قبل ما تطلب.</p>
+        </article>
+        <article class="step reveal">
+          <span class="num">02</span>
+          <h3>كلمنا على الرقم</h3>
+          <p>اتصل على ‎+20 155 100 7923 أو ابعت طلبك، وهنأكد معاك التفاصيل والعنوان.</p>
+        </article>
+        <article class="step reveal">
+          <span class="num">03</span>
+          <h3>تابع طلبك لحد باب البيت</h3>
+          <p>بنبلغك بخطوات الطلب، وتقدر تسأل عن حالته في أي وقت على نفس الرقم.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="contact-box reveal">
+        <div>
+          <span class="eyebrow" style="background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.18);color:#C9C2FF"><span class="dot"></span>تواصل معنا</span>
+          <h2>عندك سؤال أو طلب؟<br>كلمة واحدة وخلاص.</h2>
+          <p>فريق Nexo Store جاهز يرد على استفساراتك ويساعدك تختار وتطلب. الاتصال والرسائل على الرقم الرسمي بس.</p>
+        </div>
+        <div class="phone-card">
+          <span class="lbl">رقم المتجر</span>
+          <a class="num" href="tel:+201551007923">‎+20 155 100 7923</a>
+          <div class="actions">
+            <a class="btn btn-primary" href="tel:+201551007923">اتصل الآن</a>
+            <button class="btn btn-ghost" id="copyBtn" type="button" data-phone="+201551007923">انسخ الرقم</button>
+          </div>
+          <div class="copy-note" id="copyNote" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="Nexo Store">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M5 20V4h3.2L16 15.4V4h3v16h-3.2L8 8.6V20H5Z" fill="#fff"/></svg>
+          </span>
+          <span class="brand-name"><b>NEXO</b><span>STORE</span></span>
+        </a>
+        <p>متجر إلكتروني في مصر متخصص في التجارة الإلكترونية. طلباتك واستفساراتك على رقم واحد.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>الصفحة</h4>
+          <ul>
+            <li><a href="#about">عن المتجر</a></li>
+            <li><a href="#why">ليه Nexo</a></li>
+            <li><a href="#how">طريقة الطلب</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>تواصل</h4>
+          <ul>
+            <li><a class="num" href="tel:+201551007923">‎+20 155 100 7923</a></li>
+            <li><a href="#contact">اتصل بينا</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> Nexo Store. جميع الحقوق محفوظة.</span>
+      <span>صُنع في مصر</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  var toggle = document.getElementById('navToggle');
+  var menu = document.getElementById('mobileMenu');
+  toggle.addEventListener('click', function () {
+    var open = menu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? 'إغلاق القائمة' : 'فتح القائمة');
+  });
+  menu.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') {
+      menu.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  var copyBtn = document.getElementById('copyBtn');
+  var copyNote = document.getElementById('copyNote');
+  copyBtn.addEventListener('click', function () {
+    var phone = copyBtn.getAttribute('data-phone');
+    function done() {
+      copyNote.textContent = 'تم نسخ الرقم: ' + phone;
+      setTimeout(function () { copyNote.textContent = ''; }, 2500);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(phone).then(done, fallback);
+    } else { fallback(); }
+    function fallback() {
+      var t = document.createElement('textarea');
+      t.value = phone;
+      t.setAttribute('readonly', '');
+      t.style.position = 'absolute';
+      t.style.opacity = '0';
+      document.body.appendChild(t);
+      t.select();
+      try { document.execCommand('copy'); done(); }
+      catch (err) { copyNote.textContent = 'الرقم: ' + phone; }
+      document.body.removeChild(t);
+    }
+  });
+
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); });
+  }
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Store",
+  "name": "Nexo Store",
+  "description": "متجر إلكتروني في مصر متخصص في التجارة الإلكترونية",
+  "url": "https://osgalal.github.io/nexo-store/",
+  "telephone": "+201551007923",
+  "areaServed": "EG",
+  "inLanguage": "ar"
+}
+</script>
+
+</body>
+</html>
